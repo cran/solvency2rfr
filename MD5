@@ -1,0 +1,17 @@
+eaace039416f4dd909f8757b5356df08 *DESCRIPTION
+4fcba100d53c506743f14bbd0a11e4ed *LICENSE
+d985e7ab6229f685fe216169888c1599 *NAMESPACE
+9471c11d5fe4e13b9fbddddac077a1aa *NEWS.md
+3e2b05148108a802232bf0ced2eb11a3 *R/download.R
+7f382f0d2390287cc91710c3326d11fa *R/index.R
+df6cc46bc7fae1a55b713f3d5065b35a *R/solvency2rfr-package.R
+9756772864a698cd7cf9eaebb2182068 *inst/doc/index.html
+eacc4d1e7d1ad9499563b951effbd160 *inst/doc/solvency2rfr.R
+344c070e98aeb41376cc6742248a524e *inst/doc/solvency2rfr.Rmd
+ab6f0f14a6e5283238a5d9dfc9b01c39 *inst/doc/solvency2rfr.html
+13e5b9f7f9ae212f4926c104a3ed6bdd *man/rfr_index.Rd
+7b5aaa9f360ba8b4bcfe833003803c3e *man/rfr_term_structures.Rd
+a912a2f4ee8eb8363055ba3751ba4a79 *man/solvency2rfr-package.Rd
+80c81a2652366d23c46f74335b2615fc *tests/testthat.R
+a0584069b5ee690de4c5f751ca96d1e6 *tests/testthat/test-download.R
+00586bd1428abd2cfcf86794b7da40df *tests/testthat/test-index.R
